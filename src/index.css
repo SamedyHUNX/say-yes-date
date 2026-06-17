@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Pacifico&display=swap');
+
+:root {
+  --bg-dark: #07040f;
+  --bg-gradient: linear-gradient(135deg, #0b0716 0%, #190e29 50%, #0d0617 100%);
+  
+  --primary-glow: rgba(255, 77, 141, 0.55);
+  --accent-pink: #ff4d8d;
+  --accent-purple: #aa3bff;
+  --accent-gradient: linear-gradient(135deg, #ff4d8d 0%, #aa3bff 100%);
+  
+  --text-white: #ffffff;
+  --text-gray: #dcd6e8;
+  --text-muted: #8a7f9e;
+  
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-glow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --card-blur: blur(12px);
+
+  --font-sans: 'Outfit', sans-serif;
+  --font-romantic: 'Pacifico', cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-dark);
+  color: var(--text-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 77, 141, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 77, 141, 0.5);
+}
+
+/* Helper typography classes */
+.font-romantic {
+  font-family: var(--font-romantic), cursive;
+  font-weight: 400;
+}
+
+.font-small {
+  font-size: 0.85rem;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.italic {
+  font-style: italic;
+}
